@@ -53,4 +53,4 @@ go build -o takeit .
 
 ## 라이선스
 
-[Apache-2.0](LICENSE)
+[MIT](LICENSE)
